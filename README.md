@@ -5,47 +5,47 @@ The project compares multiple traditional regression algorithms with an Artifici
 
 # Algorithms Implemented
 
-Traditional Machine Learning
+- Traditional Machine Learning
 
-Linear Regression
+- Linear Regression
 
-Decision Tree Regressor
+- Decision Tree Regressor
 
-Random Forest Regressor
+- Random Forest Regressor
 
-K-Nearest Neighbors (KNN)
+- K-Nearest Neighbors (KNN)
 
-Support Vector Regression (SVR)
+- Support Vector Regression (SVR)
 
-Gradient Boosting Regressor
+- Gradient Boosting Regressor
 
 # Deep Learning
 
-Artificial Neural Network (ANN) using PyTorch
+- Artificial Neural Network (ANN) using PyTorch
 
 # Technologies Used
 
-Python
+- Python
 
-Pandas & NumPy
+- Pandas & NumPy
 
-Scikit-learn
+- Scikit-learn
 
-PyTorch
+- PyTorch
 
-Matplotlib & Seaborn
+- Matplotlib & Seaborn
 
-Jupyter Notebook
+- Jupyter Notebook
 
 # Evaluation Metrics
 
-Mean Squared Error (MSE)
+- Mean Squared Error (MSE)
 
-Root Mean Squared Error (RMSE)
+- Root Mean Squared Error (RMSE)
 
-Mean Absolute Error (MAE)
+- Mean Absolute Error (MAE)
 
-R² Score
+- R² Score
 
 # Key Results
 
@@ -53,17 +53,17 @@ Random Forest achieved the best performance among the six traditional regression
 
 # Key Learning Outcomes
 
-Implemented multiple regression algorithms.
+- Implemented multiple regression algorithms.
 
-Applied feature standardization.
+- Applied feature standardization.
 
-Built and trained an ANN using PyTorch.
+- Built and trained an ANN using PyTorch.
 
-Evaluated models using multiple regression metrics.
+- Evaluated models using multiple regression metrics.
 
-Compared traditional Machine Learning with Deep Learning.
+- Compared traditional Machine Learning with Deep Learning.
 
-Analysed model performance to identify the best candidate.
+- Analysed model performance to identify the best candidate.
 
 # Conclusion
 
