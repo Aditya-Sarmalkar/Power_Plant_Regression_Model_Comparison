@@ -3,7 +3,7 @@
 A Machine Learning and Deep Learning project focused on predicting electrical power output using the Power Plant dataset.
 The project compares multiple traditional regression algorithms with an Artificial Neural Network (ANN) to identify the best-performing model.
 
-# Algorithms Implemented
+## Algorithms Implemented
 
 - Traditional Machine Learning
 
