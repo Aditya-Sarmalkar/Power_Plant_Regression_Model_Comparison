@@ -19,11 +19,11 @@ The project compares multiple traditional regression algorithms with an Artifici
 
 - Gradient Boosting Regressor
 
-# Deep Learning
+## Deep Learning
 
 - Artificial Neural Network (ANN) using PyTorch
 
-# Technologies Used
+## Technologies Used
 
 - Python
 
@@ -37,7 +37,7 @@ The project compares multiple traditional regression algorithms with an Artifici
 
 - Jupyter Notebook
 
-# Evaluation Metrics
+## Evaluation Metrics
 
 - Mean Squared Error (MSE)
 
@@ -47,11 +47,11 @@ The project compares multiple traditional regression algorithms with an Artifici
 
 - R² Score
 
-# Key Results
+## Key Results
 
 Random Forest achieved the best performance among the six traditional regression algorithms.
 
-# Key Learning Outcomes
+## Key Learning Outcomes
 
 - Implemented multiple regression algorithms.
 
@@ -65,6 +65,6 @@ Random Forest achieved the best performance among the six traditional regression
 
 - Analysed model performance to identify the best candidate.
 
-# Conclusion
+## Conclusion
 
 Random Forest achieved the highest R² score among the evaluated models. This project demonstrates that traditional Machine Learning algorithms can outperform an ANN on certain regression problems.
